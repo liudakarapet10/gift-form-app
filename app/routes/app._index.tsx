@@ -140,7 +140,7 @@ export default function Index() {
                     </Link>
                     <Link to="?sort=TITLE&reverse=true">
                       <s-button variant={sort === "TITLE" && reverse ? "primary" : "secondary"}>
-                        Z-A
+                        Z-A.  
                       </s-button>
                     </Link>
                     <Link to="?sort=INVENTORY_TOTAL&reverse=true">
